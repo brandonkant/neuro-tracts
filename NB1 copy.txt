@@ -1,0 +1,943 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;Neurobiology Tracts &amp; Lesions — Step 1 High Yield&lt;/title&gt;</p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&amp;family=IBM+Plex+Mono:wght@400;600&amp;family=IBM+Plex+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--bg: #0a0c14;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--card: #111522;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--border: #1e2438;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--accent1: #e8c547;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--accent2: #5bc4f5;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--accent3: #f47c7c;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--accent4: #7ef5b0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--accent5: #c47ef5;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--text: #e2e8f0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--muted: #8892a4;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>* { margin: 0; padding: 0; box-sizing: border-box; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 40px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>body::before {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>top: -50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>left: -50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 200%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 200%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: radial-gradient(ellipse at 30% 20%, rgba(91,196,245,0.04) 0%, transparent 50%),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>radial-gradient(ellipse at 70% 80%, rgba(232,197,71,0.04) 0%, transparent 50%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z-index: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.container { max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 52px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: fadeDown 0.8s ease both;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tag {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--accent2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(91,196,245,0.3);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 4px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Playfair Display', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(28px, 5vw, 52px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 900;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: -1px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>h1 span { color: var(--accent1); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.subtitle {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tabs {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: fadeDown 0.8s 0.1s ease both;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tab {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 8px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--card);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tab:hover { color: var(--text); border-color: var(--accent2); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tab.active { color: var(--bg); background: var(--accent2); border-color: var(--accent2); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section { display: none; animation: fadeIn 0.4s ease both; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section.active { display: block; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Playfair Display', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section-title::after {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>table {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-collapse: collapse;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 13.5px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>thead tr {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.03);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>th {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 12px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>td {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 13px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom: 1px solid rgba(30,36,56,0.8);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>vertical-align: top;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.55;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>tr:hover td { background: rgba(255,255,255,0.015); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tract-name {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.badge {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 2px 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.5px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.badge-motor { background: rgba(244,124,124,0.15); color: var(--accent3); border: 1px solid rgba(244,124,124,0.25); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.badge-sensory { background: rgba(91,196,245,0.12); color: var(--accent2); border: 1px solid rgba(91,196,245,0.22); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.badge-cerebellar { background: rgba(126,245,176,0.12); color: var(--accent4); border: 1px solid rgba(126,245,176,0.22); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.badge-visceral { background: rgba(196,126,245,0.12); color: var(--accent5); border: 1px solid rgba(196,126,245,0.22); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.badge-special { background: rgba(232,197,71,0.12); color: var(--accent1); border: 1px solid rgba(232,197,71,0.22); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cross { color: var(--accent3); font-weight: 700; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.ipsi { color: var(--accent4); font-weight: 700; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.key { color: var(--accent1); font-weight: 600; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-card {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--card);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 22px 26px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: border-color 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-card:hover { border-color: rgba(91,196,245,0.3); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-card::before {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>left: 0; top: 0; bottom: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-card.motor::before { background: var(--accent3); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-card.sensory::before { background: var(--accent2); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-card.mixed::before { background: var(--accent1); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-card.cerebellar::before { background: var(--accent4); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-card.brainstem::before { background: var(--accent5); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-header {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items: flex-start;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-name {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Playfair Display', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 17px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-loc {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-findings {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #c8d0dc;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.65;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-findings strong { color: var(--accent1); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lesion-findings .mnemonic {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(232,197,71,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(232,197,71,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 2px 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--accent1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media (max-width: 680px) { .grid2 { grid-template-columns: 1fr; } }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.reflex-table td:first-child { color: var(--accent2); font-family: 'IBM Plex Mono', monospace; font-size: 12px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dermatome-tip {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(232,197,71,0.06);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(232,197,71,0.18);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 14px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #d4bc60;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.3px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.umn-lmn {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 32px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media (max-width: 600px) { .umn-lmn { grid-template-columns: 1fr; } }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.umn-box, .lmn-box {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--card);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.umn-box { border-top: 3px solid var(--accent3); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lmn-box { border-top: 3px solid var(--accent2); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.box-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.umn-box .box-title { color: var(--accent3); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.lmn-box .box-title { color: var(--accent2); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>ul.findings { list-style: none; padding: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ul.findings li {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 5px 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #c8d0dc;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ul.findings li::before { content: '→'; color: var(--muted); flex-shrink: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ul.findings li:last-child { border-bottom: none; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>@keyframes fadeDown {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>from { opacity: 0; transform: translateY(-16px); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>to { opacity: 1; transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>@keyframes fadeIn {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>from { opacity: 0; transform: translateY(8px); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>to { opacity: 1; transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.legend {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'IBM Plex Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.legend-item { display: flex; align-items: center; gap: 6px; color: var(--muted); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.legend-dot { width: 10px; height: 10px; border-radius: 50%; }</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tag"&gt;USMLE Step 1 — High Yield&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Neurobiology &lt;span&gt;Tracts &amp; Lesions&lt;/span&gt;&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="subtitle"&gt;// Spinal Cord · Brainstem · Cerebral · Reflexes&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="tabs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tab active" onclick="showSection('tracts', this)"&gt;Tracts&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tab" onclick="showSection('umn-lmn', this)"&gt;UMN vs LMN&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tab" onclick="showSection('spinal', this)"&gt;Spinal Lesions&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tab" onclick="showSection('brainstem', this)"&gt;Brainstem Lesions&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tab" onclick="showSection('cerebral', this)"&gt;Cortical/Cerebral&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="tab" onclick="showSection('reflexes', this)"&gt;Reflexes&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- TRACTS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section active" id="tracts"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="color: var(--accent2)"&gt;Major CNS Tracts&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Tract&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Type&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Function&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Decussation&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;th&gt;Location in cord&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Lateral Corticospinal&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-motor"&gt;Motor&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Voluntary motor — limbs (especially fine motor)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="cross"&gt;Crosses&lt;/span&gt; at medullary pyramids (pyramidal decussation)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Lateral funiculus&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Anterior Corticospinal&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-motor"&gt;Motor&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Voluntary motor — axial/trunk muscles&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="cross"&gt;Crosses&lt;/span&gt; at spinal cord level (anterior white commissure)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Anterior funiculus&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Dorsal Columns (DCML)&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-sensory"&gt;Sensory&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Vibration, proprioception, fine (discriminative) touch, pressure&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="cross"&gt;Crosses&lt;/span&gt; in medulla (sensory decussation / medial lemniscus)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Posterior (dorsal) funiculus&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Spinothalamic (Anterolateral)&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-sensory"&gt;Sensory&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Pain, temperature; crude touch (anterior spinothalamic)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="cross"&gt;Crosses&lt;/span&gt; within 1–2 levels of entry via anterior white commissure&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Anterior &amp; lateral funiculus&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Spinocerebellar (Dorsal)&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-cerebellar"&gt;Cerebellar&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Unconscious proprioception — ipsilateral lower limb&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="ipsi"&gt;Does NOT cross&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Lateral funiculus (posterior)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Spinocerebellar (Ventral)&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-cerebellar"&gt;Cerebellar&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Unconscious proprioception — bilateral lower limb&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Crosses twice (net ipsilateral)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Lateral funiculus (anterior)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Rubrospinal&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-motor"&gt;Motor&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Flexor motor facilitation (minor in humans)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="cross"&gt;Crosses&lt;/span&gt; in midbrain (tegmental decussation)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Lateral funiculus&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Vestibulospinal (Lateral)&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-motor"&gt;Motor&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Extensor muscle tone; balance/postural reflexes&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="ipsi"&gt;Ipsilateral&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Anterior funiculus&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Reticulospinal&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-motor"&gt;Motor&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Autonomic functions; modulate spinal cord reflexes&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Both&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Anterior &amp; lateral funiculus&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Medial Lemniscus&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-sensory"&gt;Sensory&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;2nd order DCML neurons (brainstem); projects to thalamus (VPL)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Crosses at medulla&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Brainstem&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Trigeminal Lemniscus&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-sensory"&gt;Sensory&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Face sensation → VPM thalamus&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Crosses&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Brainstem&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="tract-name"&gt;Corticobulbar&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;&lt;span class="badge badge-motor"&gt;Motor&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Voluntary motor to cranial nerve nuclei&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Bilateral (mostly) — CN VII lower face is contralateral only&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;td&gt;Internal capsule (genu)&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/table&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="font-size: 16px; color: var(--accent1)"&gt;Key Thalamic Relay Nuclei&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Nucleus&lt;/th&gt;&lt;th&gt;Input&lt;/th&gt;&lt;th&gt;Output&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="key"&gt;VPL&lt;/span&gt; — Ventral Posterolateral&lt;/td&gt;&lt;td&gt;Body sensation (DCML + spinothalamic)&lt;/td&gt;&lt;td&gt;Primary somatosensory cortex (S1)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="key"&gt;VPM&lt;/span&gt; — Ventral Posteromedial&lt;/td&gt;&lt;td&gt;Face sensation (CN V); taste (VII, IX)&lt;/td&gt;&lt;td&gt;Primary somatosensory cortex (S1)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="key"&gt;VL&lt;/span&gt; — Ventral Lateral&lt;/td&gt;&lt;td&gt;Cerebellum, basal ganglia&lt;/td&gt;&lt;td&gt;Primary motor cortex (M1)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="key"&gt;LGN&lt;/span&gt; — Lateral Geniculate&lt;/td&gt;&lt;td&gt;Optic tract (CN II)&lt;/td&gt;&lt;td&gt;Visual cortex (occipital)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="key"&gt;MGN&lt;/span&gt; — Medial Geniculate&lt;/td&gt;&lt;td&gt;Inferior colliculus (auditory)&lt;/td&gt;&lt;td&gt;Auditory cortex (temporal)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="key"&gt;Pulvinar&lt;/span&gt;&lt;/td&gt;&lt;td&gt;Superior colliculus, visual areas&lt;/td&gt;&lt;td&gt;Association cortex&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- UMN vs LMN --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section" id="umn-lmn"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="color: var(--accent3)"&gt;Upper vs Lower Motor Neuron Lesions&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="umn-lmn"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="umn-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box-title"&gt;Upper Motor Neuron (UMN)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul class="findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Spasticity (increased tone — velocity-dependent)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Hyperreflexia (DTRs increased)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Positive Babinski (extensor plantar)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Clasp-knife rigidity&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Weakness (not atrophy initially)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;No fasciculations&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Clonus may be present&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top: 14px; font-size: 12px; color: var(--muted); font-family: 'IBM Plex Mono', monospace;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Location: cortex → internal capsule → brainstem → lateral corticospinal tract</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lmn-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box-title"&gt;Lower Motor Neuron (LMN)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul class="findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Flaccidity (decreased tone)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Hyporeflexia / areflexia&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Negative Babinski&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Muscle atrophy (denervation)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Fasciculations (spontaneous firing)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Fibrillations on EMG&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Weakness in specific muscle distribution&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top: 14px; font-size: 12px; color: var(--muted); font-family: 'IBM Plex Mono', monospace;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Location: anterior horn cell → nerve root → peripheral nerve → NMJ</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="font-size: 16px; color: var(--accent4)"&gt;Motor Neuron Diseases — Key Examples&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Disease&lt;/th&gt;&lt;th&gt;UMN Signs&lt;/th&gt;&lt;th&gt;LMN Signs&lt;/th&gt;&lt;th&gt;Notes&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="tract-name"&gt;ALS&lt;/span&gt;&lt;/td&gt;&lt;td&gt;✓ Yes&lt;/td&gt;&lt;td&gt;✓ Yes&lt;/td&gt;&lt;td&gt;Both combined; NO sensory loss; NO eye movement involvement&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="tract-name"&gt;MS&lt;/span&gt;&lt;/td&gt;&lt;td&gt;✓ Yes&lt;/td&gt;&lt;td&gt;✗ Rare&lt;/td&gt;&lt;td&gt;Demyelinating; relapsing-remitting; optic neuritis common&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="tract-name"&gt;Spinal muscular atrophy (SMA)&lt;/span&gt;&lt;/td&gt;&lt;td&gt;✗ No&lt;/td&gt;&lt;td&gt;✓ Yes&lt;/td&gt;&lt;td&gt;SMN1 deletion; LMN only&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="tract-name"&gt;Polio&lt;/span&gt;&lt;/td&gt;&lt;td&gt;✗ No&lt;/td&gt;&lt;td&gt;✓ Yes&lt;/td&gt;&lt;td&gt;Asymmetric; anterior horn cells; NO sensory loss&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;&lt;span class="tract-name"&gt;Werdnig-Hoffmann&lt;/span&gt;&lt;/td&gt;&lt;td&gt;✗ No&lt;/td&gt;&lt;td&gt;✓ Yes&lt;/td&gt;&lt;td&gt;"Floppy baby"; fatal; AR SMN1&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- SPINAL LESIONS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section" id="spinal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="color: var(--accent1)"&gt;Spinal Cord Lesion Syndromes&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="grid2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card mixed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Brown-Séquard Syndrome&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Hemisection of spinal cord&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="badge badge-special"&gt;HIGH YIELD&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Ipsilateral:&lt;/strong&gt; UMN weakness below lesion · loss of vibration/proprioception (DCML)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Contralateral:&lt;/strong&gt; loss of pain/temperature (spinothalamic) — 1-2 levels below&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;At level of lesion:&lt;/strong&gt; ipsilateral LMN weakness, ipsilateral loss of all sensation</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="mnemonic"&gt;⚡ SAME side = motor + DC | OPPOSITE = pain/temp&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card sensory"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Central Cord Syndrome&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Central canal expansion / syrinx&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="badge badge-special"&gt;HIGH YIELD&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Cape/shawl distribution:&lt;/strong&gt; bilateral loss of pain &amp; temperature (spinothalamic fibers cross here)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Spares dorsal columns (vibration/proprioception preserved)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>LMN signs at level; UMN signs below&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color: var(--accent5)"&gt;Causes: syringomyelia, hematomyelia, Chiari&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="mnemonic"&gt;⚡ Suspended sensory loss — pain/temp only, bilateral&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card motor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Anterior Cord Syndrome&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Anterior spinal artery occlusion&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Lost:&lt;/strong&gt; bilateral motor (corticospinal), pain &amp; temperature (spinothalamic)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Preserved:&lt;/strong&gt; vibration, proprioception, fine touch (dorsal columns intact)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color: var(--accent3)"&gt;Most common cord infarct pattern&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card sensory"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Posterior Cord Syndrome&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Dorsal column ischemia / tabes dorsalis&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Lost:&lt;/strong&gt; vibration, proprioception, fine touch bilaterally&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Preserved:&lt;/strong&gt; pain, temperature, motor function&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Positive Romberg; wide-based gait&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color: var(--accent5)"&gt;Cause: B12 deficiency, tabes dorsalis (syphilis)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card mixed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Complete Cord Transection&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Spinal shock → spastic paraplegia&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Acute (spinal shock):&lt;/strong&gt; flaccid paralysis, areflexia, loss of all sensation below&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Chronic:&lt;/strong&gt; UMN spasticity, hyperreflexia, Babinski below lesion&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Loss of bladder/bowel control; autonomic dysfunction</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card mixed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Subacute Combined Degeneration&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Vitamin B12 deficiency&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="badge badge-special"&gt;HIGH YIELD&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Lateral corticospinal + dorsal columns affected&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;UMN signs&lt;/strong&gt; (spasticity, Babinski) + &lt;strong&gt;dorsal column loss&lt;/strong&gt; (vibration/proprioception)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>+ peripheral neuropathy (LMN component)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color: var(--accent4)"&gt;Also: megaloblastic anemia, glossitis&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card cerebellar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Amyotrophic Lateral Sclerosis&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Lateral corticospinal + anterior horn&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>UMN (spasticity, hyperreflexia) + LMN (fasciculations, atrophy) combined&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>NO sensory loss · NO bowel/bladder (initially) · NO eye movement&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color: var(--accent3)"&gt;SOD1 mutation (~20% familial)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card cerebellar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Friedreich's Ataxia&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Spinocerebellar tracts + dorsal columns&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Gait ataxia, dysarthria, nystagmus&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Loss of vibration/proprioception (dorsal columns)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Areflexia (dorsal root ganglion neurons)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color: var(--accent4)"&gt;AR; frataxin gene (GAA repeat); hypertrophic cardiomyopathy&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- BRAINSTEM LESIONS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section" id="brainstem"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="color: var(--accent5)"&gt;Brainstem Stroke Syndromes&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="lesion-card brainstem"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-name"&gt;Lateral Medullary (Wallenberg) Syndrome&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-loc"&gt;PICA occlusion → lateral medulla&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="badge badge-special"&gt;VERY HIGH YIELD&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Ipsilateral:&lt;/strong&gt; facial pain/temp loss (CN V nucleus) · Horner's syndrome (descending sympathetics) · CN IX/X (dysphagia, hoarseness, ↓ gag) · CN VIII (vertigo, nystagmus) · cerebellar ataxia (inferior cerebellar peduncle)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Contralateral:&lt;/strong&gt; body pain/temperature loss (lateral spinothalamic)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Motor function PRESERVED (pyramids spared)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="mnemonic"&gt;⚡ Mnemonic: "AICA/PICA Don't Infarct Perfectly" — ipsilateral face, contralateral body for pain/temp&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="lesion-card brainstem"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-name"&gt;Medial Medullary Syndrome&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-loc"&gt;Anterior spinal artery → medial medulla&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Ipsilateral:&lt;/strong&gt; CN XII palsy (tongue deviates ipsilateral — LMN)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Contralateral:&lt;/strong&gt; UMN weakness of arm/leg (pyramidal tract); loss of vibration/proprioception (medial lemniscus)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Pain/temp preserved</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="lesion-card brainstem"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-name"&gt;Lateral Pontine (AICA) Syndrome&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-loc"&gt;AICA occlusion → lateral pons&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Ipsilateral:&lt;/strong&gt; CN V (face sensation/motor), CN VI (lateral gaze palsy), CN VII (facial droop — LMN), CN VIII (hearing loss, vertigo), Horner's, cerebellar ataxia&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Contralateral:&lt;/strong&gt; body pain/temperature loss</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="lesion-card brainstem"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-name"&gt;Weber Syndrome&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-loc"&gt;Medial midbrain — PCA/posterior communicating artery&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="badge badge-special"&gt;HIGH YIELD&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Ipsilateral:&lt;/strong&gt; CN III palsy (ptosis, mydriasis, "down and out" eye)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Contralateral:&lt;/strong&gt; UMN hemiplegia (corticospinal tract in crus cerebri)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="mnemonic"&gt;⚡ CN III + contralateral hemiplegia = Weber&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="lesion-card brainstem"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-name"&gt;Parinaud Syndrome&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="lesion-loc"&gt;Superior colliculus / pretectal area (midbrain)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Paralysis of upward gaze (upgaze palsy)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Convergence-retraction nystagmus · pupillary light-near dissociation&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span style="color: var(--accent5)"&gt;Cause: pineal tumor (germinoma), hydrocephalus, MS&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="margin-top: 30px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="section-title" style="font-size: 16px; color: var(--accent2)"&gt;Cranial Nerve Localization Summary&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;CN&lt;/th&gt;&lt;th&gt;Foramen&lt;/th&gt;&lt;th&gt;Main Functions&lt;/th&gt;&lt;th&gt;Key Lesion / Step 1 Pearl&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;I — Olfactory&lt;/td&gt;&lt;td&gt;Cribriform plate&lt;/td&gt;&lt;td&gt;Smell&lt;/td&gt;&lt;td&gt;Anosmia: head trauma, frontal lobe tumors&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;II — Optic&lt;/td&gt;&lt;td&gt;Optic canal&lt;/td&gt;&lt;td&gt;Vision&lt;/td&gt;&lt;td&gt;Optic neuritis (MS); visual field defects by lesion location&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;III — Oculomotor&lt;/td&gt;&lt;td&gt;SOF&lt;/td&gt;&lt;td&gt;Most EOM, lid (levator), pupil constriction&lt;/td&gt;&lt;td&gt;PComm aneurysm → "down and out" + fixed dilated pupil; DM → pupil-sparing&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;IV — Trochlear&lt;/td&gt;&lt;td&gt;SOF&lt;/td&gt;&lt;td&gt;Superior oblique (depression in adduction)&lt;/td&gt;&lt;td&gt;Head tilt away from lesion; can't look down medially&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;V — Trigeminal&lt;/td&gt;&lt;td&gt;V1/V2: SOF/foramen rotundum; V3: foramen ovale&lt;/td&gt;&lt;td&gt;Face sensation; V3 mastication&lt;/td&gt;&lt;td&gt;Herpes zoster (V1); trigeminal neuralgia (V2/V3)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;VI — Abducens&lt;/td&gt;&lt;td&gt;SOF&lt;/td&gt;&lt;td&gt;Lateral rectus (abduction)&lt;/td&gt;&lt;td&gt;Long intracranial course → ↑ICP false localizer; medial deviation&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;VII — Facial&lt;/td&gt;&lt;td&gt;Stylomastoid foramen&lt;/td&gt;&lt;td&gt;Face muscles; taste anterior 2/3; lacrimation; salivation&lt;/td&gt;&lt;td&gt;UMN: forehead spared; LMN (Bell's): entire face; Ramsay Hunt (VZV)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;VIII — Vestibulocochlear&lt;/td&gt;&lt;td&gt;Internal acoustic meatus&lt;/td&gt;&lt;td&gt;Hearing; vestibular&lt;/td&gt;&lt;td&gt;Acoustic neuroma (NF2 bilateral); CNVIII at CPA&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;IX — Glossopharyngeal&lt;/td&gt;&lt;td&gt;Jugular foramen&lt;/td&gt;&lt;td&gt;Taste post 1/3; parotid; pharynx sensation; carotid sinus&lt;/td&gt;&lt;td&gt;Gag reflex (afferent)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;X — Vagus&lt;/td&gt;&lt;td&gt;Jugular foramen&lt;/td&gt;&lt;td&gt;Gag (efferent); palate; visceral parasympathetics&lt;/td&gt;&lt;td&gt;Uvula deviates AWAY from lesion&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;XI — Accessory&lt;/td&gt;&lt;td&gt;Jugular foramen&lt;/td&gt;&lt;td&gt;SCM, trapezius&lt;/td&gt;&lt;td&gt;Weak shoulder shrug / head turn&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;XII — Hypoglossal&lt;/td&gt;&lt;td&gt;Hypoglossal canal&lt;/td&gt;&lt;td&gt;Tongue movement&lt;/td&gt;&lt;td&gt;LMN: tongue deviates TOWARD lesion&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- CORTICAL/CEREBRAL --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section" id="cerebral"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="color: var(--accent4)"&gt;Cortical &amp; Cerebral Lesions&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="grid2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card mixed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Internal Capsule&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Genu, Anterior limb, Posterior limb&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Posterior limb:&lt;/strong&gt; corticospinal + corticobulbar → contralateral hemiplegia + face&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Genu:&lt;/strong&gt; corticobulbar → contralateral face/tongue weakness&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Most common lacunar infarct location (MCA lenticulostriate arteries)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card motor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Frontal Lobe&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;MCA superior division / ACA&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Precentral gyrus (M1):&lt;/strong&gt; contralateral motor deficits&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;ACA territory:&lt;/strong&gt; leg &gt; arm weakness (homunculus: leg medial)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Broca's area (L inf frontal):&lt;/strong&gt; expressive aphasia (non-fluent) — comprehension intact&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Frontal eye fields (FEF): eyes deviate TOWARD lesion</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="mnemonic"&gt;⚡ Broca = Broken speech (non-fluent)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card sensory"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Temporal Lobe&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;MCA inferior division&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Wernicke's area (L superior temporal):&lt;/strong&gt; receptive aphasia — fluent but nonsensical speech&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Contralateral superior quadrantanopia ("pie in the sky" — Meyer's loop)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Auditory cortex (Heschl's gyri); memory (hippocampus)</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="mnemonic"&gt;⚡ Wernicke = Words are Wacky (fluent but incomprehensible)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card sensory"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Parietal Lobe&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Postcentral gyrus + association&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Contralateral inferior quadrantanopia ("pie on the floor")&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Dominant (L):&lt;/strong&gt; Gerstmann syndrome (agraphia, acalculia, finger agnosia, L-R confusion), conduction aphasia&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Non-dominant (R):&lt;/strong&gt; hemispatial neglect, dressing apraxia, constructional apraxia</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card cerebellar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Cerebellum&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Vermis vs. hemispheres&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Lateral hemispheres → ipsilateral limb ataxia&lt;/strong&gt; (past-pointing, intention tremor, dysdiadochokinesia)&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Vermis → truncal/gait ataxia&lt;/strong&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>DANISH: Dysdiadochokinesia, Ataxia, Nystagmus, Intention tremor, Slurred speech, Hypotonia</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="mnemonic"&gt;⚡ Cerebellum = IPSILATERAL signs&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lesion-card motor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-name"&gt;Basal Ganglia Circuits&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lesion-loc"&gt;Striatum, Globus pallidus, Substantia nigra&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lesion-findings"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Parkinson's (SNpc loss):&lt;/strong&gt; TRAP — Tremor (resting 4-5Hz), Rigidity (cogwheel), Akinesia, Postural instability&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Huntington's:&lt;/strong&gt; Caudate atrophy; chorea, dementia, psychiatric symptoms; CAG repeat; AD&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Hemiballismus:&lt;/strong&gt; subthalamic nucleus lesion → contralateral wild flinging movements</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="margin-top: 20px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="section-title" style="font-size: 16px; color: var(--accent2)"&gt;Visual Field Defects by Lesion Location&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Lesion Location&lt;/th&gt;&lt;th&gt;Visual Defect&lt;/th&gt;&lt;th&gt;Cause&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;Optic nerve (before chiasm)&lt;/td&gt;&lt;td&gt;Monocular blindness (ipsilateral eye)&lt;/td&gt;&lt;td&gt;Optic neuritis, CRAO&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;Optic chiasm (center)&lt;/td&gt;&lt;td&gt;Bitemporal hemianopia&lt;/td&gt;&lt;td&gt;Pituitary adenoma, craniopharyngioma&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;Optic tract (post-chiasm)&lt;/td&gt;&lt;td&gt;Contralateral homonymous hemianopia&lt;/td&gt;&lt;td&gt;MCA stroke&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;Meyer's loop (temporal lobe)&lt;/td&gt;&lt;td&gt;Contralateral superior quadrantanopia ("pie in sky")&lt;/td&gt;&lt;td&gt;Temporal lobectomy, TLE&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;Parietal lobe (optic radiation)&lt;/td&gt;&lt;td&gt;Contralateral inferior quadrantanopia ("pie on floor")&lt;/td&gt;&lt;td&gt;MCA stroke&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;tr&gt;&lt;td&gt;Occipital cortex (calcarine)&lt;/td&gt;&lt;td&gt;Contralateral homonymous hemianopia with macular sparing&lt;/td&gt;&lt;td&gt;PCA stroke (macular = MCA)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- REFLEXES --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section" id="reflexes"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="color: var(--accent2)"&gt;Deep Tendon Reflexes &amp; Key Reflexes&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="dermatome-tip"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>💡 MNEMONIC: 1,2 — buckle my shoe (S1,2 Achilles) · 3,4 — kick the door (L3,4 patellar) · 5,6 — pick up stix (C5,6 biceps/brachioradialis) · 7,8 — lay them straight (C7,8 triceps)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;table class="reflex-table"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Reflex&lt;/th&gt;&lt;th&gt;Spinal Level&lt;/th&gt;&lt;th&gt;Nerve&lt;/th&gt;&lt;th&gt;How to Elicit&lt;/th&gt;&lt;th&gt;Response&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Biceps&lt;/td&gt;&lt;td&gt;C5–C6&lt;/td&gt;&lt;td&gt;Musculocutaneous&lt;/td&gt;&lt;td&gt;Tap biceps tendon&lt;/td&gt;&lt;td&gt;Forearm flexion&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Brachioradialis&lt;/td&gt;&lt;td&gt;C5–C6&lt;/td&gt;&lt;td&gt;Radial&lt;/td&gt;&lt;td&gt;Tap styloid process of radius&lt;/td&gt;&lt;td&gt;Forearm flexion/supination&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Triceps&lt;/td&gt;&lt;td&gt;C7–C8&lt;/td&gt;&lt;td&gt;Radial&lt;/td&gt;&lt;td&gt;Tap triceps tendon&lt;/td&gt;&lt;td&gt;Forearm extension&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Patellar (knee jerk)&lt;/td&gt;&lt;td&gt;L3–L4&lt;/td&gt;&lt;td&gt;Femoral&lt;/td&gt;&lt;td&gt;Tap patellar tendon&lt;/td&gt;&lt;td&gt;Leg extension&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Achilles (ankle jerk)&lt;/td&gt;&lt;td&gt;S1–S2&lt;/td&gt;&lt;td&gt;Tibial&lt;/td&gt;&lt;td&gt;Tap Achilles tendon&lt;/td&gt;&lt;td&gt;Plantar flexion&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Cremasteric&lt;/td&gt;&lt;td&gt;L1–L2&lt;/td&gt;&lt;td&gt;Genitofemoral&lt;/td&gt;&lt;td&gt;Stroke inner thigh&lt;/td&gt;&lt;td&gt;Cremasteric contraction (scrotal elevation)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Bulbocavernosus&lt;/td&gt;&lt;td&gt;S3–S4&lt;/td&gt;&lt;td&gt;Pudendal&lt;/td&gt;&lt;td&gt;Pinch glans/clitoris&lt;/td&gt;&lt;td&gt;Anal sphincter contraction&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Anal wink&lt;/td&gt;&lt;td&gt;S3–S4&lt;/td&gt;&lt;td&gt;Pudendal&lt;/td&gt;&lt;td&gt;Perianal skin stimulation&lt;/td&gt;&lt;td&gt;External anal sphincter contraction&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/table&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="font-size: 16px; color: var(--accent1); margin-top: 10px"&gt;Pathological Reflexes&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Reflex&lt;/th&gt;&lt;th&gt;How Elicited&lt;/th&gt;&lt;th&gt;Normal Response&lt;/th&gt;&lt;th&gt;Abnormal (UMN)&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Babinski&lt;/td&gt;&lt;td&gt;Stroke lateral plantar foot&lt;/td&gt;&lt;td&gt;Plantar flexion of big toe + toe fanning&lt;/td&gt;&lt;td&gt;Dorsiflexion of hallux + fanning = UMN (extensor plantar)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Chaddock&lt;/td&gt;&lt;td&gt;Stroke lateral foot below lateral malleolus&lt;/td&gt;&lt;td&gt;Plantar flexion&lt;/td&gt;&lt;td&gt;Dorsiflexion of hallux (UMN variant)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Hoffman's&lt;/td&gt;&lt;td&gt;Flick distal phalanx of middle finger&lt;/td&gt;&lt;td&gt;No response&lt;/td&gt;&lt;td&gt;Thumb + index finger flexion = UMN in hand&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Clonus&lt;/td&gt;&lt;td&gt;Rapid dorsiflexion of ankle held&lt;/td&gt;&lt;td&gt;No repetitive beats&lt;/td&gt;&lt;td&gt;Repetitive beats = UMN (hyperreflexia)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Rooting&lt;/td&gt;&lt;td&gt;Stroke corner of mouth&lt;/td&gt;&lt;td&gt;Normal in neonates&lt;/td&gt;&lt;td&gt;Pathological in adults = frontal lobe lesion&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;Grasp&lt;/td&gt;&lt;td&gt;Object placed in palm&lt;/td&gt;&lt;td&gt;Normal in neonates&lt;/td&gt;&lt;td&gt;Pathological grasp = frontal lobe lesion&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/table&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-title" style="font-size: 16px; color: var(--accent4); margin-top: 24px"&gt;Key Dermatomal Landmarks&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Dermatome&lt;/th&gt;&lt;th&gt;Landmark&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;C2&lt;/td&gt;&lt;td&gt;Occiput&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;C4&lt;/td&gt;&lt;td&gt;Clavicle / cape area&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;C6&lt;/td&gt;&lt;td&gt;Thumb (and lateral forearm)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;C7&lt;/td&gt;&lt;td&gt;Middle finger&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;C8&lt;/td&gt;&lt;td&gt;Little finger&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;T4&lt;/td&gt;&lt;td&gt;Nipple line&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;T7&lt;/td&gt;&lt;td&gt;Xiphoid process&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;T10&lt;/td&gt;&lt;td&gt;Umbilicus&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;T12 / L1&lt;/td&gt;&lt;td&gt;Inguinal ligament&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;L4&lt;/td&gt;&lt;td&gt;Medial foot / big toe (along with L5)&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;L5&lt;/td&gt;&lt;td&gt;Dorsal foot / great toe&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;S1&lt;/td&gt;&lt;td&gt;Lateral/plantar foot; heel&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tr&gt;&lt;td&gt;S2–S4&lt;/td&gt;&lt;td&gt;Perineum / saddle area&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">function showSection(id, tab) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('.section').forEach(s =&gt; s.classList.remove('active'));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('.tab').forEach(t =&gt; t.classList.remove('active'));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById(id).classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>tab.classList.add('active');</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
